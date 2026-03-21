@@ -1,0 +1,12 @@
+# Agent skills (restored via npm run skills:install)
+.agents/skills/
+.agent/
+.claude/skills/
+.cursor/skills/
+
+# IDE configs
+.trae/
+.windsurf/
+
+# Node
+node_modules/
